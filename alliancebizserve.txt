@@ -1,0 +1,15 @@
+AllianceBizServe/
+│
+├── index.html
+├── about.html
+├── services.html
+├── contact.html
+├── assets/
+│   ├── css/
+│   │      style.css
+│   ├── js/
+│   │      script.js
+│   ├── images/
+│   │      logo.png
+│   │      hero.jpg
+│   └── icons/

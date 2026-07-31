@@ -1,0 +1,434 @@
+/* ==========================================================
+   Alliance Biz Serve Pvt. Ltd.
+   Main Stylesheet
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    background:#fff;
+    line-height:1.7;
+}
+
+/* ======================
+Top Bar
+======================*/
+
+.topbar{
+    background:#0b5ed7;
+    color:#fff;
+    font-size:14px;
+    padding:10px 0;
+}
+
+.topbar i{
+    margin-right:8px;
+}
+
+.topbar a{
+    color:#fff;
+    text-decoration:none;
+}
+
+/* ======================
+Navbar
+======================*/
+
+.navbar{
+    padding:15px 0;
+    transition:.4s;
+}
+
+.navbar-brand{
+    font-size:26px;
+    font-weight:700;
+}
+
+.navbar-brand img{
+    margin-right:10px;
+}
+
+.nav-link{
+    color:#fff !important;
+    font-weight:500;
+    margin-left:20px;
+}
+
+.nav-link:hover{
+    color:#ffd54f !important;
+}
+
+/* ======================
+Hero
+======================*/
+
+.hero{
+
+background:linear-gradient(rgba(0,75,170,.88),
+rgba(0,75,170,.88)),
+url("../images/hero.jpg");
+
+background-size:cover;
+background-position:center;
+
+min-height:90vh;
+
+display:flex;
+
+align-items:center;
+
+color:#fff;
+
+}
+
+.hero h1{
+
+font-size:55px;
+
+font-weight:700;
+
+margin-bottom:25px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+margin-bottom:30px;
+
+}
+
+.hero img{
+
+border-radius:20px;
+
+box-shadow:0 15px 45px rgba(0,0,0,.3);
+
+}
+
+/* Buttons */
+
+.btn-warning{
+
+padding:15px 35px;
+
+border-radius:40px;
+
+font-weight:600;
+
+transition:.4s;
+
+}
+
+.btn-warning:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* ======================
+Section
+======================*/
+
+section{
+
+padding:80px 0;
+
+}
+
+section h2{
+
+font-weight:700;
+
+margin-bottom:25px;
+
+color:#0b5ed7;
+
+}
+
+section p{
+
+font-size:17px;
+
+}
+
+/* ======================
+Cards
+======================*/
+
+.card{
+
+border:none;
+
+border-radius:18px;
+
+overflow:hidden;
+
+transition:.4s;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+height:100%;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.card-body{
+
+padding:40px;
+
+}
+
+.card i{
+
+margin-bottom:20px;
+
+}
+
+/* ======================
+Services
+======================*/
+
+.services{
+
+background:#f8f9fa;
+
+}
+
+.services h4{
+
+margin-top:20px;
+
+font-weight:600;
+
+}
+
+.services p{
+
+font-size:15px;
+
+}
+
+/* ======================
+CTA
+======================*/
+
+.cta{
+
+background:#0b5ed7;
+
+color:#fff;
+
+text-align:center;
+
+padding:80px 0;
+
+}
+
+.cta h2{
+
+color:#fff;
+
+font-size:40px;
+
+margin-bottom:20px;
+
+}
+
+.cta p{
+
+font-size:20px;
+
+margin-bottom:30px;
+
+}
+
+/* ======================
+Footer
+======================*/
+
+footer{
+
+background:#0d1b2a;
+
+color:#fff;
+
+padding:70px 0 20px;
+
+}
+
+footer h4{
+
+margin-bottom:25px;
+
+font-weight:600;
+
+}
+
+footer p{
+
+color:#ddd;
+
+}
+
+footer hr{
+
+border-color:#444;
+
+margin:30px 0;
+
+}
+
+footer a{
+
+color:#fff;
+
+text-decoration:none;
+
+}
+
+footer a:hover{
+
+color:#ffd54f;
+
+}
+
+/* ======================
+Images
+======================*/
+
+img{
+
+max-width:100%;
+
+display:block;
+
+}
+
+.rounded{
+
+border-radius:15px !important;
+
+}
+
+/* ======================
+Utility
+======================*/
+
+.text-primary{
+
+color:#0b5ed7 !important;
+
+}
+
+.bg-primary{
+
+background:#0b5ed7 !important;
+
+}
+
+/* ======================
+Responsive
+======================*/
+
+@media(max-width:991px){
+
+.hero{
+
+text-align:center;
+
+padding:100px 0;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+.nav-link{
+
+margin-left:0;
+
+padding:10px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.cta h2{
+
+font-size:28px;
+
+}
+
+.card{
+
+margin-bottom:30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+
+font-size:20px;
+
+}
+
+.topbar{
+
+text-align:center;
+
+}
+
+.hero{
+
+min-height:70vh;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+}
